@@ -1,0 +1,1041 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Nexus Studio — We turn complex ideas into elegant digital products. Strategy, design, and engineering for ambitious startups." />
+  <meta name="keywords" content="digital agency, product design, web development, UX design, startup, SaaS" />
+  <meta property="og:title" content="Nexus Studio — Digital Product Agency" />
+  <meta property="og:description" content="Strategy, design, and engineering for ambitious startups." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0A0F1E" />
+  <title>Nexus Studio — Digital Product Agency</title>
+
+  <!-- Preconnect for performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- Fonts: Plus Jakarta Sans + Inter + Orbitron -->
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&family=Orbitron:wght@500;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tabler Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css" />
+
+  <!-- Bootstrap 5 -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       LOADING SCREEN
+  ═══════════════════════════════════════════ -->
+  <div id="loadingScreen" class="loading-screen" aria-hidden="true">
+    <div class="loading-inner">
+      <div class="loading-logo">NX</div>
+      <div class="loading-bar"><div class="loading-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       SCROLL PROGRESS BAR
+  ═══════════════════════════════════════════ -->
+  <div id="scrollProgress" class="scroll-progress" role="progressbar" aria-label="Page scroll progress"></div>
+
+  <!-- ═══════════════════════════════════════════
+       TOAST CONTAINER
+  ═══════════════════════════════════════════ -->
+  <div id="toastContainer" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- ═══════════════════════════════════════════
+       STICKY NAVIGATION
+  ═══════════════════════════════════════════ -->
+  <header id="siteHeader" class="site-header">
+    <nav class="navbar navbar-expand-lg" aria-label="Main navigation">
+      <div class="container-xl">
+
+        <!-- Logo -->
+        <a href="#home" class="navbar-brand" aria-label="Nexus Studio home">
+          <span class="brand-mark">NX</span>
+          <span class="brand-name">Nexus</span>
+        </a>
+
+        <!-- Desktop Nav -->
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav mx-auto gap-1">
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+            <li class="nav-item"><a class="nav-link" href="#work">Work</a></li>
+            <li class="nav-item"><a class="nav-link" href="#team">Team</a></li>
+            <li class="nav-item"><a class="nav-link" href="#pricing">Pricing</a></li>
+            <li class="nav-item"><a class="nav-link" href="#blog">Insights</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+          <div class="d-flex align-items-center gap-3">
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode" title="Toggle dark/light mode">
+              <i class="ti ti-sun" id="themeIcon"></i>
+            </button>
+            <a href="#contact" class="btn btn-primary-grad">
+              Book a Call <i class="ti ti-arrow-right ms-1"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Mobile controls -->
+        <div class="d-flex d-lg-none align-items-center gap-2">
+          <button class="theme-toggle" id="themeToggleMobile" aria-label="Toggle dark mode">
+            <i class="ti ti-sun" id="themeIconMobile"></i>
+          </button>
+          <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+
+      </div>
+    </nav>
+
+    <!-- Mobile drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <nav aria-label="Mobile navigation">
+        <ul>
+          <li><a href="#about"    class="mobile-link">About</a></li>
+          <li><a href="#services" class="mobile-link">Services</a></li>
+          <li><a href="#work"     class="mobile-link">Work</a></li>
+          <li><a href="#team"     class="mobile-link">Team</a></li>
+          <li><a href="#pricing"  class="mobile-link">Pricing</a></li>
+          <li><a href="#blog"     class="mobile-link">Insights</a></li>
+          <li><a href="#contact"  class="mobile-link">Contact</a></li>
+        </ul>
+        <a href="#contact" class="btn btn-primary-grad w-100 mt-3">Book a Call</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+
+    <!-- ═══════════════════════════════════════════
+         HERO SECTION
+    ═══════════════════════════════════════════ -->
+    <section class="hero-section" aria-labelledby="heroHeadline">
+      <!-- Animated mesh orb -->
+      <div class="hero-orb" id="heroOrb" aria-hidden="true">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+      </div>
+
+      <div class="container-xl">
+        <div class="row align-items-center min-vh-100 py-5">
+          <div class="col-lg-7 col-xl-6">
+            <div class="hero-content reveal-up">
+              <div class="hero-badge mb-4">
+                <span class="badge-dot"></span>
+                <span>Available for new projects · Q3 2025</span>
+              </div>
+              <h1 class="hero-headline" id="heroHeadline">
+                We build<br />
+                <span class="gradient-text" id="rotatingWord">products</span><br />
+                that scale.
+              </h1>
+              <p class="hero-sub mt-4 mb-5">
+                Nexus Studio partners with ambitious startups to transform complex ideas into elegant digital experiences. Strategy, design, and engineering — under one roof.
+              </p>
+              <div class="hero-actions d-flex flex-wrap gap-3">
+                <a href="#work" class="btn btn-primary-grad btn-lg">
+                  View our work <i class="ti ti-arrow-right ms-2"></i>
+                </a>
+                <a href="#contact" class="btn btn-outline-light-custom btn-lg">
+                  Start a project
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-5 col-xl-6 d-none d-lg-flex justify-content-end">
+            <div class="hero-card-cluster reveal-right">
+              <!-- Floating metric cards -->
+              <div class="metric-card glass-card" style="--delay:0s">
+                <div class="metric-icon"><i class="ti ti-rocket"></i></div>
+                <div>
+                  <div class="metric-num" data-count="148">0</div>
+                  <div class="metric-label">Projects shipped</div>
+                </div>
+              </div>
+              <div class="metric-card glass-card" style="--delay:.15s">
+                <div class="metric-icon accent-green"><i class="ti ti-trending-up"></i></div>
+                <div>
+                  <div class="metric-num">4.9<span style="font-size:1rem">★</span></div>
+                  <div class="metric-label">Client satisfaction</div>
+                </div>
+              </div>
+              <div class="metric-card glass-card" style="--delay:.3s">
+                <div class="metric-icon accent-coral"><i class="ti ti-clock"></i></div>
+                <div>
+                  <div class="metric-num"><span class="metric-num" data-count="72">0</span>h</div>
+                  <div class="metric-label">Avg. first delivery</div>
+                </div>
+              </div>
+              <!-- Central device mockup -->
+              <div class="device-mockup glass-card">
+                <div class="mockup-bar">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="mockup-screen">
+                  <div class="mockup-line w-75"></div>
+                  <div class="mockup-line w-50 accent"></div>
+                  <div class="mockup-grid">
+                    <div class="mockup-block"></div>
+                    <div class="mockup-block tall"></div>
+                    <div class="mockup-block accent-block"></div>
+                    <div class="mockup-block"></div>
+                  </div>
+                  <div class="mockup-line w-60"></div>
+                  <div class="mockup-line w-40"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll cue -->
+      <a href="#about" class="scroll-cue" aria-label="Scroll to about section">
+        <i class="ti ti-chevron-down"></i>
+      </a>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         LOGO TICKER (social proof)
+    ═══════════════════════════════════════════ -->
+    <section class="ticker-section" aria-label="Trusted by companies">
+      <div class="container-xl mb-3">
+        <p class="ticker-label">Trusted by teams at</p>
+      </div>
+      <div class="ticker-track" aria-hidden="true">
+        <div class="ticker-inner">
+          <span>Stripe</span><span>Vercel</span><span>Notion</span><span>Linear</span>
+          <span>Framer</span><span>Figma</span><span>Arc</span><span>Loom</span>
+          <span>Stripe</span><span>Vercel</span><span>Notion</span><span>Linear</span>
+          <span>Framer</span><span>Figma</span><span>Arc</span><span>Loom</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         ABOUT SECTION
+    ═══════════════════════════════════════════ -->
+    <section id="about" class="section-pad" aria-labelledby="aboutHeading">
+      <div class="container-xl">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5 reveal-left">
+            <div class="about-visual">
+              <div class="about-img-main glass-card-light">
+                <div class="about-img-placeholder">
+                  <i class="ti ti-building-skyscraper"></i>
+                </div>
+              </div>
+              <div class="about-stat-card glass-card">
+                <span class="as-num" data-count="8">0</span>
+                <span class="as-label">Years of craft</span>
+              </div>
+              <div class="about-stat-card right glass-card">
+                <span class="as-num" data-count="42">0</span>
+                <span class="as-label">Team members</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-7 col-xl-6 offset-xl-1 reveal-right">
+            <div class="section-eyebrow">Who we are</div>
+            <h2 class="section-heading" id="aboutHeading">
+              A studio obsessed with<br /><em>craft and clarity</em>
+            </h2>
+            <p class="section-body mt-4">
+              Founded in 2016, Nexus Studio was built on a simple belief: the best digital products come from teams that think deeply about both the user and the business. We embed with your team as a true partner, not a vendor.
+            </p>
+            <p class="section-body mt-3">
+              From zero-to-one product definition to scaling established platforms, we bring structured thinking and precise execution to every engagement.
+            </p>
+            <div class="about-pillars mt-5">
+              <div class="pillar"><i class="ti ti-bulb"></i><span>Strategy first</span></div>
+              <div class="pillar"><i class="ti ti-palette"></i><span>Design-led</span></div>
+              <div class="pillar"><i class="ti ti-code"></i><span>Engineering excellence</span></div>
+            </div>
+            <a href="#contact" class="btn btn-primary-grad mt-5">Work with us <i class="ti ti-arrow-right ms-2"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         STATS SECTION
+    ═══════════════════════════════════════════ -->
+    <section class="stats-section" aria-label="Company statistics">
+      <div class="container-xl">
+        <div class="row g-4 text-center">
+          <div class="col-6 col-md-3 reveal-up">
+            <div class="stat-item">
+              <div class="stat-num"><span data-count="148">0</span>+</div>
+              <div class="stat-label">Projects delivered</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3 reveal-up" style="--delay:.1s">
+            <div class="stat-item">
+              <div class="stat-num"><span data-count="96">0</span>%</div>
+              <div class="stat-label">Client retention rate</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3 reveal-up" style="--delay:.2s">
+            <div class="stat-item">
+              <div class="stat-num">$<span data-count="240">0</span>M+</div>
+              <div class="stat-label">Raised by our clients</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3 reveal-up" style="--delay:.3s">
+            <div class="stat-item">
+              <div class="stat-num"><span data-count="18">0</span></div>
+              <div class="stat-label">Countries reached</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         SERVICES SECTION
+    ═══════════════════════════════════════════ -->
+    <section id="services" class="section-pad dark-section" aria-labelledby="servicesHeading">
+      <div class="container-xl">
+        <div class="row justify-content-center mb-5">
+          <div class="col-lg-7 text-center reveal-up">
+            <div class="section-eyebrow light">What we do</div>
+            <h2 class="section-heading light" id="servicesHeading">Services built for<br /><em>scale</em></h2>
+            <p class="section-body light mt-3">We offer end-to-end product services — so you never have to stitch together multiple agencies.</p>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <!-- Service cards -->
+          <div class="col-md-6 col-lg-4 reveal-up" style="--delay:0s">
+            <div class="service-card glass-card h-100">
+              <div class="sc-icon" style="--ic:#4F46E5"><i class="ti ti-map-2"></i></div>
+              <h3 class="sc-title">Product Strategy</h3>
+              <p class="sc-body">Market research, competitor analysis, roadmap definition, and go-to-market planning. We help you build the right thing before building it right.</p>
+              <ul class="sc-list">
+                <li>Discovery workshops</li>
+                <li>User research & personas</li>
+                <li>Product roadmapping</li>
+              </ul>
+              <a href="#contact" class="sc-link">Explore <i class="ti ti-arrow-right"></i></a>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal-up" style="--delay:.1s">
+            <div class="service-card glass-card h-100 featured-service">
+              <div class="featured-badge">Most Popular</div>
+              <div class="sc-icon" style="--ic:#7C3AED"><i class="ti ti-vector-triangle"></i></div>
+              <h3 class="sc-title">UX/UI Design</h3>
+              <p class="sc-body">From wireframes to polished interfaces. We design products that feel intuitive and look exceptional across every breakpoint.</p>
+              <ul class="sc-list">
+                <li>User flows & wireframes</li>
+                <li>Design systems</li>
+                <li>Prototype & usability testing</li>
+              </ul>
+              <a href="#contact" class="sc-link">Explore <i class="ti ti-arrow-right"></i></a>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal-up" style="--delay:.2s">
+            <div class="service-card glass-card h-100">
+              <div class="sc-icon" style="--ic:#FF6B6B"><i class="ti ti-terminal-2"></i></div>
+              <h3 class="sc-title">Engineering</h3>
+              <p class="sc-body">Full-stack web and mobile development. Clean architecture, automated testing, and CI/CD pipelines that let you ship with confidence.</p>
+              <ul class="sc-list">
+                <li>React / Next.js / Node.js</li>
+                <li>React Native / Flutter</li>
+                <li>DevOps & cloud architecture</li>
+              </ul>
+              <a href="#contact" class="sc-link">Explore <i class="ti ti-arrow-right"></i></a>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal-up" style="--delay:.3s">
+            <div class="service-card glass-card h-100">
+              <div class="sc-icon" style="--ic:#06B6D4"><i class="ti ti-chart-bar"></i></div>
+              <h3 class="sc-title">Growth & Analytics</h3>
+              <p class="sc-body">Instrument your product for growth. We set up event tracking, A/B testing frameworks, and dashboards that drive decisions.</p>
+              <ul class="sc-list">
+                <li>Analytics architecture</li>
+                <li>A/B testing systems</li>
+                <li>Conversion optimisation</li>
+              </ul>
+              <a href="#contact" class="sc-link">Explore <i class="ti ti-arrow-right"></i></a>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal-up" style="--delay:.4s">
+            <div class="service-card glass-card h-100">
+              <div class="sc-icon" style="--ic:#10B981"><i class="ti ti-cpu"></i></div>
+              <h3 class="sc-title">AI Integration</h3>
+              <p class="sc-body">We embed LLM-powered features, recommendation engines, and intelligent automations directly into your product stack.</p>
+              <ul class="sc-list">
+                <li>LLM integration & RAG</li>
+                <li>AI-powered search</li>
+                <li>Workflow automation</li>
+              </ul>
+              <a href="#contact" class="sc-link">Explore <i class="ti ti-arrow-right"></i></a>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal-up" style="--delay:.5s">
+            <div class="service-card glass-card h-100">
+              <div class="sc-icon" style="--ic:#F59E0B"><i class="ti ti-refresh"></i></div>
+              <h3 class="sc-title">Product Retainer</h3>
+              <p class="sc-body">An ongoing partnership. A dedicated squad available monthly for continuous iteration, support, and feature development.</p>
+              <ul class="sc-list">
+                <li>Dedicated squad model</li>
+                <li>Monthly sprint cadence</li>
+                <li>Priority SLA</li>
+              </ul>
+              <a href="#contact" class="sc-link">Explore <i class="ti ti-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         WHY CHOOSE US
+    ═══════════════════════════════════════════ -->
+    <section id="features" class="section-pad why-section" aria-labelledby="whyHeading">
+      <div class="container-xl">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5 reveal-left">
+            <div class="section-eyebrow">Why Nexus</div>
+            <h2 class="section-heading" id="whyHeading">The operating system<br />of a great <em>agency</em></h2>
+            <p class="section-body mt-4">We've obsessively refined how we work to eliminate the problems that make agency engagements painful: scope creep, slow feedback loops, and disconnected handoffs.</p>
+            <a href="#contact" class="btn btn-primary-grad mt-4">See how we work</a>
+          </div>
+          <div class="col-lg-7 reveal-right">
+            <div class="row g-3">
+              <div class="col-sm-6">
+                <div class="why-card">
+                  <div class="why-icon"><i class="ti ti-bolt"></i></div>
+                  <h4>Fast without rushing</h4>
+                  <p>Our proven sprint system delivers working software in 72 hours, not weeks.</p>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="why-card">
+                  <div class="why-icon accent-violet"><i class="ti ti-eye"></i></div>
+                  <h4>Full transparency</h4>
+                  <p>Live Notion workspace, daily async updates, and weekly video syncs. No black boxes.</p>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="why-card">
+                  <div class="why-icon accent-coral"><i class="ti ti-users"></i></div>
+                  <h4>Embedded, not outsourced</h4>
+                  <p>We join your Slack, attend your standups, and think like a co-founder.</p>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="why-card">
+                  <div class="why-icon accent-green"><i class="ti ti-shield-check"></i></div>
+                  <h4>Outcome guarantees</h4>
+                  <p>We stand behind our work. If you're not happy with a sprint, we redo it free.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         PORTFOLIO / WORK
+    ═══════════════════════════════════════════ -->
+    <section id="work" class="section-pad dark-section" aria-labelledby="workHeading">
+      <div class="container-xl">
+        <div class="d-flex flex-wrap justify-content-between align-items-end mb-5 gap-3 reveal-up">
+          <div>
+            <div class="section-eyebrow light">Selected work</div>
+            <h2 class="section-heading light mb-0" id="workHeading">Projects we're<br /><em>proud of</em></h2>
+          </div>
+          <div class="portfolio-filters d-flex gap-2 flex-wrap">
+            <button class="pf-btn active" data-filter="all">All</button>
+            <button class="pf-btn" data-filter="saas">SaaS</button>
+            <button class="pf-btn" data-filter="mobile">Mobile</button>
+            <button class="pf-btn" data-filter="design">Design</button>
+          </div>
+        </div>
+
+        <div class="row g-4" id="portfolioGrid">
+          <div class="col-md-6 col-lg-4 portfolio-item reveal-up" data-category="saas" style="--delay:0s">
+            <div class="project-card glass-card">
+              <div class="project-thumb" style="--c1:#4F46E5;--c2:#7C3AED">
+                <i class="ti ti-chart-pie-2"></i>
+              </div>
+              <div class="project-info">
+                <div class="project-tags"><span>SaaS</span><span>React</span></div>
+                <h3 class="project-title">Flowboard Analytics</h3>
+                <p class="project-desc">Real-time analytics dashboard for e-commerce operators. Processed $2.4B in GMV in year one.</p>
+                <a href="#" class="project-link">Case study <i class="ti ti-arrow-up-right"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 portfolio-item reveal-up" data-category="mobile" style="--delay:.1s">
+            <div class="project-card glass-card">
+              <div class="project-thumb" style="--c1:#FF6B6B;--c2:#FF8E53">
+                <i class="ti ti-device-mobile"></i>
+              </div>
+              <div class="project-info">
+                <div class="project-tags"><span>Mobile</span><span>Flutter</span></div>
+                <h3 class="project-title">Pulse Health App</h3>
+                <p class="project-desc">Consumer health tracking app. Reached #3 in App Store Health category within 6 weeks.</p>
+                <a href="#" class="project-link">Case study <i class="ti ti-arrow-up-right"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 portfolio-item reveal-up" data-category="design" style="--delay:.2s">
+            <div class="project-card glass-card">
+              <div class="project-thumb" style="--c1:#10B981;--c2:#06B6D4">
+                <i class="ti ti-layout-dashboard"></i>
+              </div>
+              <div class="project-info">
+                <div class="project-tags"><span>Design System</span><span>Figma</span></div>
+                <h3 class="project-title">Orbit Design System</h3>
+                <p class="project-desc">Enterprise design system for a 120-person fintech. Cut design-to-dev handoff time by 65%.</p>
+                <a href="#" class="project-link">Case study <i class="ti ti-arrow-up-right"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 portfolio-item reveal-up" data-category="saas" style="--delay:.3s">
+            <div class="project-card glass-card">
+              <div class="project-thumb" style="--c1:#F59E0B;--c2:#EF4444">
+                <i class="ti ti-robot"></i>
+              </div>
+              <div class="project-info">
+                <div class="project-tags"><span>SaaS</span><span>AI</span></div>
+                <h3 class="project-title">Draftly AI Writer</h3>
+                <p class="project-desc">AI-powered content generation platform. Grew to 40K users in 90 days post-launch.</p>
+                <a href="#" class="project-link">Case study <i class="ti ti-arrow-up-right"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 portfolio-item reveal-up" data-category="mobile" style="--delay:.4s">
+            <div class="project-card glass-card">
+              <div class="project-thumb" style="--c1:#7C3AED;--c2:#4F46E5">
+                <i class="ti ti-credit-card"></i>
+              </div>
+              <div class="project-info">
+                <div class="project-tags"><span>Mobile</span><span>Fintech</span></div>
+                <h3 class="project-title">Vault Finance</h3>
+                <p class="project-desc">Personal finance and budgeting app. Series A raise of $8M led by Sequoia.</p>
+                <a href="#" class="project-link">Case study <i class="ti ti-arrow-up-right"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 portfolio-item reveal-up" data-category="design" style="--delay:.5s">
+            <div class="project-card glass-card">
+              <div class="project-thumb" style="--c1:#06B6D4;--c2:#10B981">
+                <i class="ti ti-world"></i>
+              </div>
+              <div class="project-info">
+                <div class="project-tags"><span>Web</span><span>Branding</span></div>
+                <h3 class="project-title">Terra Carbon Platform</h3>
+                <p class="project-desc">Carbon offset marketplace redesign. Conversion rate increased 3.2× post-launch.</p>
+                <a href="#" class="project-link">Case study <i class="ti ti-arrow-up-right"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         TEAM SECTION
+    ═══════════════════════════════════════════ -->
+    <section id="team" class="section-pad" aria-labelledby="teamHeading">
+      <div class="container-xl">
+        <div class="row justify-content-center mb-5">
+          <div class="col-lg-6 text-center reveal-up">
+            <div class="section-eyebrow">The people</div>
+            <h2 class="section-heading" id="teamHeading">Talent that ships<br /><em>exceptional work</em></h2>
+          </div>
+        </div>
+        <div class="row g-4 justify-content-center">
+          <div class="col-sm-6 col-lg-3 reveal-up" style="--delay:0s">
+            <div class="team-card">
+              <div class="team-avatar" style="--ac:#4F46E5">
+                <span>AM</span>
+              </div>
+              <h4 class="team-name">Aiden Moore</h4>
+              <p class="team-role">Co-founder & CEO</p>
+              <p class="team-bio">Former VP Product at Intercom. 12 years building B2B SaaS products.</p>
+              <div class="team-socials">
+                <a href="#" aria-label="LinkedIn"><i class="ti ti-brand-linkedin"></i></a>
+                <a href="#" aria-label="Twitter"><i class="ti ti-brand-x"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3 reveal-up" style="--delay:.1s">
+            <div class="team-card">
+              <div class="team-avatar" style="--ac:#7C3AED">
+                <span>SC</span>
+              </div>
+              <h4 class="team-name">Sofia Chen</h4>
+              <p class="team-role">Co-founder & Design Lead</p>
+              <p class="team-bio">Previously design director at Figma. Obsessed with design systems and motion.</p>
+              <div class="team-socials">
+                <a href="#" aria-label="LinkedIn"><i class="ti ti-brand-linkedin"></i></a>
+                <a href="#" aria-label="Dribbble"><i class="ti ti-brand-dribbble"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3 reveal-up" style="--delay:.2s">
+            <div class="team-card">
+              <div class="team-avatar" style="--ac:#FF6B6B">
+                <span>RK</span>
+              </div>
+              <h4 class="team-name">Raj Kapoor</h4>
+              <p class="team-role">CTO & Engineering Lead</p>
+              <p class="team-bio">Ex-Staff Engineer at Stripe. Specialises in distributed systems and developer experience.</p>
+              <div class="team-socials">
+                <a href="#" aria-label="LinkedIn"><i class="ti ti-brand-linkedin"></i></a>
+                <a href="#" aria-label="GitHub"><i class="ti ti-brand-github"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3 reveal-up" style="--delay:.3s">
+            <div class="team-card">
+              <div class="team-avatar" style="--ac:#10B981">
+                <span>LT</span>
+              </div>
+              <h4 class="team-name">Layla Torres</h4>
+              <p class="team-role">Head of Growth</p>
+              <p class="team-bio">Scaled three startups from seed to Series B. Expert in product-led growth strategies.</p>
+              <div class="team-socials">
+                <a href="#" aria-label="LinkedIn"><i class="ti ti-brand-linkedin"></i></a>
+                <a href="#" aria-label="Twitter"><i class="ti ti-brand-x"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         TESTIMONIALS
+    ═══════════════════════════════════════════ -->
+    <section class="section-pad testimonials-section dark-section" aria-labelledby="testimonialsHeading">
+      <div class="container-xl">
+        <div class="row justify-content-center mb-5">
+          <div class="col-lg-6 text-center reveal-up">
+            <div class="section-eyebrow light">Client voices</div>
+            <h2 class="section-heading light" id="testimonialsHeading">Don't take our word<br /><em>for it</em></h2>
+          </div>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4 reveal-up" style="--delay:0s">
+            <div class="testimonial-card glass-card">
+              <div class="tc-stars">★★★★★</div>
+              <p class="tc-quote">"Nexus didn't just build what we asked for — they pushed back on two assumptions that would have cost us months. The product we shipped was better than anything we'd envisioned."</p>
+              <div class="tc-author">
+                <div class="tc-avatar" style="--ac:#4F46E5">JW</div>
+                <div>
+                  <strong>James Walsh</strong>
+                  <span>CEO, Flowboard Analytics</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal-up" style="--delay:.1s">
+            <div class="testimonial-card glass-card featured-testimonial">
+              <div class="tc-stars">★★★★★</div>
+              <p class="tc-quote">"The design system they built has scaled to 12 product teams without breaking. I've worked with a lot of design agencies — Nexus operates at a different level entirely."</p>
+              <div class="tc-author">
+                <div class="tc-avatar" style="--ac:#7C3AED">MR</div>
+                <div>
+                  <strong>Maya Roberts</strong>
+                  <span>CPO, Finova Bank</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal-up" style="--delay:.2s">
+            <div class="testimonial-card glass-card">
+              <div class="tc-stars">★★★★★</div>
+              <p class="tc-quote">"We went from idea to App Store in 14 weeks. Their process is insanely well-structured — weekly deliverables, no surprises, and the code quality passed our Series A due diligence."</p>
+              <div class="tc-author">
+                <div class="tc-avatar" style="--ac:#FF6B6B">DK</div>
+                <div>
+                  <strong>David Kim</strong>
+                  <span>Founder, Pulse Health</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         PRICING SECTION
+    ═══════════════════════════════════════════ -->
+    <section id="pricing" class="section-pad" aria-labelledby="pricingHeading">
+      <div class="container-xl">
+        <div class="row justify-content-center mb-5">
+          <div class="col-lg-7 text-center reveal-up">
+            <div class="section-eyebrow">Simple pricing</div>
+            <h2 class="section-heading" id="pricingHeading">Transparent. Predictable.<br /><em>No surprises.</em></h2>
+            <div class="pricing-toggle mt-4">
+              <span>Monthly</span>
+              <label class="toggle-switch" aria-label="Toggle billing period">
+                <input type="checkbox" id="billingToggle" />
+                <span class="toggle-track"></span>
+              </label>
+              <span>Annual <em class="save-badge">Save 20%</em></span>
+            </div>
+          </div>
+        </div>
+        <div class="row g-4 justify-content-center">
+          <div class="col-md-6 col-lg-4 reveal-up" style="--delay:0s">
+            <div class="pricing-card">
+              <div class="pc-tier">Starter</div>
+              <div class="pc-price">
+                <span class="pc-amount" data-monthly="8,500" data-annual="6,800">$8,500</span>
+                <span class="pc-period">/month</span>
+              </div>
+              <p class="pc-desc">For early-stage startups validating their product with users.</p>
+              <ul class="pc-features">
+                <li><i class="ti ti-check"></i>1 dedicated designer</li>
+                <li><i class="ti ti-check"></i>Up to 2 sprints/month</li>
+                <li><i class="ti ti-check"></i>Weekly sync calls</li>
+                <li><i class="ti ti-check"></i>Figma source files</li>
+                <li class="disabled"><i class="ti ti-x"></i>Engineering support</li>
+                <li class="disabled"><i class="ti ti-x"></i>Priority SLA</li>
+              </ul>
+              <a href="#contact" class="btn btn-outline-dark-custom w-100">Get started</a>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal-up" style="--delay:.1s">
+            <div class="pricing-card featured-pricing">
+              <div class="pc-popular">Most popular</div>
+              <div class="pc-tier">Growth</div>
+              <div class="pc-price">
+                <span class="pc-amount" data-monthly="18,000" data-annual="14,400">$18,000</span>
+                <span class="pc-period">/month</span>
+              </div>
+              <p class="pc-desc">For funded teams that need design and engineering to move fast together.</p>
+              <ul class="pc-features">
+                <li><i class="ti ti-check"></i>1 designer + 2 engineers</li>
+                <li><i class="ti ti-check"></i>4 sprints/month</li>
+                <li><i class="ti ti-check"></i>Daily async updates</li>
+                <li><i class="ti ti-check"></i>Full code + design handoff</li>
+                <li><i class="ti ti-check"></i>Engineering support</li>
+                <li class="disabled"><i class="ti ti-x"></i>Dedicated account manager</li>
+              </ul>
+              <a href="#contact" class="btn btn-primary-grad w-100">Get started</a>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal-up" style="--delay:.2s">
+            <div class="pricing-card">
+              <div class="pc-tier">Scale</div>
+              <div class="pc-price">
+                <span class="pc-amount" data-monthly="35,000" data-annual="28,000">$35,000</span>
+                <span class="pc-period">/month</span>
+              </div>
+              <p class="pc-desc">For growth-stage companies that need a full embedded squad.</p>
+              <ul class="pc-features">
+                <li><i class="ti ti-check"></i>Full squad (5–8 people)</li>
+                <li><i class="ti ti-check"></i>Unlimited sprints</li>
+                <li><i class="ti ti-check"></i>Dedicated account manager</li>
+                <li><i class="ti ti-check"></i>Priority 4hr SLA</li>
+                <li><i class="ti ti-check"></i>Quarterly strategy review</li>
+                <li><i class="ti ti-check"></i>Equity/success fee option</li>
+              </ul>
+              <a href="#contact" class="btn btn-outline-dark-custom w-100">Talk to us</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         BLOG PREVIEW
+    ═══════════════════════════════════════════ -->
+    <section id="blog" class="section-pad dark-section" aria-labelledby="blogHeading">
+      <div class="container-xl">
+        <div class="d-flex flex-wrap justify-content-between align-items-end mb-5 gap-3">
+          <div class="reveal-left">
+            <div class="section-eyebrow light">Thinking out loud</div>
+            <h2 class="section-heading light mb-0" id="blogHeading">Insights from the<br /><em>studio</em></h2>
+          </div>
+          <a href="#" class="btn btn-outline-glass reveal-right">All articles <i class="ti ti-arrow-right ms-1"></i></a>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4 reveal-up" style="--delay:0s">
+            <article class="blog-card glass-card">
+              <div class="blog-thumb" style="--c1:#4F46E5;--c2:#7C3AED">
+                <span class="blog-category">Strategy</span>
+              </div>
+              <div class="blog-body">
+                <div class="blog-meta"><time>June 12, 2025</time> · 6 min read</div>
+                <h3 class="blog-title">The four questions to answer before writing a single line of code</h3>
+                <p class="blog-excerpt">Most products fail not because of bad engineering, but because the problem was poorly understood. Here's how we run discovery.</p>
+                <a href="#" class="blog-link">Read article <i class="ti ti-arrow-right"></i></a>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal-up" style="--delay:.1s">
+            <article class="blog-card glass-card">
+              <div class="blog-thumb" style="--c1:#FF6B6B;--c2:#F59E0B">
+                <span class="blog-category">Design</span>
+              </div>
+              <div class="blog-body">
+                <div class="blog-meta"><time>May 28, 2025</time> · 9 min read</div>
+                <h3 class="blog-title">Why most design systems collapse — and what to do about it</h3>
+                <p class="blog-excerpt">We've built 14 design systems. Here are the architectural decisions that determine whether one survives contact with a real product team.</p>
+                <a href="#" class="blog-link">Read article <i class="ti ti-arrow-right"></i></a>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal-up" style="--delay:.2s">
+            <article class="blog-card glass-card">
+              <div class="blog-thumb" style="--c1:#10B981;--c2:#06B6D4">
+                <span class="blog-category">Engineering</span>
+              </div>
+              <div class="blog-body">
+                <div class="blog-meta"><time>May 14, 2025</time> · 7 min read</div>
+                <h3 class="blog-title">How we cut our average time-to-merge from 4 days to 6 hours</h3>
+                <p class="blog-excerpt">A detailed breakdown of the CI/CD and code review process changes that transformed our engineering velocity.</p>
+                <a href="#" class="blog-link">Read article <i class="ti ti-arrow-right"></i></a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         FAQ SECTION
+    ═══════════════════════════════════════════ -->
+    <section id="faq" class="section-pad" aria-labelledby="faqHeading">
+      <div class="container-xl">
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <div class="text-center mb-5 reveal-up">
+              <div class="section-eyebrow">Before you reach out</div>
+              <h2 class="section-heading" id="faqHeading">Common <em>questions</em></h2>
+            </div>
+            <div class="faq-list reveal-up" id="faqList">
+              <div class="faq-item">
+                <button class="faq-q" aria-expanded="false">How quickly can you start a project?<i class="ti ti-chevron-down"></i></button>
+                <div class="faq-a"><p>Once contracts are signed, we typically kick off within 5 business days. Our onboarding process takes 2–3 days and by the end of week one you'll have seen your first deliverables.</p></div>
+              </div>
+              <div class="faq-item">
+                <button class="faq-q" aria-expanded="false">Do you work with early-stage startups?<i class="ti ti-chevron-down"></i></button>
+                <div class="faq-a"><p>Yes. Some of our best work has been with pre-seed and seed-stage companies. We're comfortable working from a napkin sketch through to a production-grade product. We're particularly strong at zero-to-one product definition.</p></div>
+              </div>
+              <div class="faq-item">
+                <button class="faq-q" aria-expanded="false">Who will I actually work with day-to-day?<i class="ti ti-chevron-down"></i></button>
+                <div class="faq-a"><p>Every engagement has a dedicated project lead who is your single point of contact. You'll never be bounced between account managers or junior staff. The people who pitch you are the people who build for you.</p></div>
+              </div>
+              <div class="faq-item">
+                <button class="faq-q" aria-expanded="false">Do you offer fixed-price project quotes?<i class="ti ti-chevron-down"></i></button>
+                <div class="faq-a"><p>We offer both fixed-price scoped engagements (for well-defined projects) and monthly retainers (for ongoing partnerships). Most clients start with a fixed Discovery sprint of 2–3 weeks before committing to a larger engagement.</p></div>
+              </div>
+              <div class="faq-item">
+                <button class="faq-q" aria-expanded="false">What happens to the code and designs at the end?<i class="ti ti-chevron-down"></i></button>
+                <div class="faq-a"><p>You own everything. All source code, design files, and assets are transferred to you upon final payment. We use MIT-licensed or proprietary code we've developed; we'll flag any third-party dependencies upfront.</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         CONTACT SECTION
+    ═══════════════════════════════════════════ -->
+    <section id="contact" class="section-pad dark-section" aria-labelledby="contactHeading">
+      <div class="container-xl">
+        <div class="row g-5 align-items-start">
+          <div class="col-lg-5 reveal-left">
+            <div class="section-eyebrow light">Get in touch</div>
+            <h2 class="section-heading light" id="contactHeading">Let's build something<br /><em>remarkable</em></h2>
+            <p class="section-body light mt-4">Tell us about your project and we'll respond within 24 hours with initial thoughts and next steps.</p>
+            <div class="contact-details mt-5">
+              <div class="cd-item">
+                <i class="ti ti-mail"></i>
+                <a href="mailto:hello@nexusstudio.io">hello@nexusstudio.io</a>
+              </div>
+              <div class="cd-item">
+                <i class="ti ti-phone"></i>
+                <a href="tel:+14155550100">+1 (415) 555-0100</a>
+              </div>
+              <div class="cd-item">
+                <i class="ti ti-map-pin"></i>
+                <span>San Francisco · London · Singapore</span>
+              </div>
+            </div>
+            <!-- Map placeholder -->
+            <div class="map-placeholder mt-4">
+              <i class="ti ti-map-2"></i>
+              <span>San Francisco, CA 94105</span>
+            </div>
+          </div>
+
+          <div class="col-lg-6 offset-lg-1 reveal-right">
+            <form id="contactForm" class="contact-form glass-card" novalidate>
+              <!-- Honeypot -->
+              <input type="text" name="phone" tabindex="-1" aria-hidden="true" style="display:none" />
+
+              <div class="row g-3">
+                <div class="col-sm-6">
+                  <label for="cf-name" class="form-label">Your name <span aria-hidden="true">*</span></label>
+                  <input type="text" id="cf-name" name="name" class="form-control" placeholder="Jane Smith" required autocomplete="name" />
+                  <div class="invalid-feedback" id="nameError"></div>
+                </div>
+                <div class="col-sm-6">
+                  <label for="cf-email" class="form-label">Email address <span aria-hidden="true">*</span></label>
+                  <input type="email" id="cf-email" name="email" class="form-control" placeholder="jane@company.com" required autocomplete="email" />
+                  <div class="invalid-feedback" id="emailError"></div>
+                </div>
+                <div class="col-12">
+                  <label for="cf-subject" class="form-label">Subject <span aria-hidden="true">*</span></label>
+                  <input type="text" id="cf-subject" name="subject" class="form-control" placeholder="Tell us what you need help with" required />
+                  <div class="invalid-feedback" id="subjectError"></div>
+                </div>
+                <div class="col-12">
+                  <label for="cf-budget" class="form-label">Approximate budget</label>
+                  <select id="cf-budget" name="budget" class="form-select">
+                    <option value="">Select a range</option>
+                    <option>Under $10K</option>
+                    <option>$10K – $30K</option>
+                    <option>$30K – $100K</option>
+                    <option>$100K+</option>
+                    <option>Ongoing retainer</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label for="cf-message" class="form-label">Message <span aria-hidden="true">*</span></label>
+                  <textarea id="cf-message" name="message" class="form-control" rows="5" placeholder="Describe your project, goals, and timeline..." required></textarea>
+                  <div class="invalid-feedback" id="messageError"></div>
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn btn-primary-grad w-100 btn-lg" id="submitBtn">
+                    <span id="submitText">Send message <i class="ti ti-send ms-1"></i></span>
+                    <span id="submitSpinner" class="d-none">
+                      <span class="spinner-border spinner-border-sm me-2" role="status" aria-hidden="true"></span>
+                      Sending…
+                    </span>
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         NEWSLETTER
+    ═══════════════════════════════════════════ -->
+    <section class="newsletter-section" aria-labelledby="newsletterHeading">
+      <div class="container-xl">
+        <div class="newsletter-inner reveal-up">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-6">
+              <div class="section-eyebrow" style="color:var(--indigo)">Weekly dispatch</div>
+              <h2 class="section-heading mb-1" id="newsletterHeading">Studio notes from<br /><em>the field</em></h2>
+              <p class="section-body">Product insights, case studies, and industry analysis. No fluff. Straight to your inbox every Tuesday.</p>
+            </div>
+            <div class="col-lg-6">
+              <form class="newsletter-form" id="newsletterForm" novalidate>
+                <div class="nl-input-group">
+                  <input type="email" id="nl-email" name="email" placeholder="your@email.com" aria-label="Email address" required />
+                  <button type="submit" class="btn btn-primary-grad">Subscribe</button>
+                </div>
+                <p class="nl-fine">7,400+ readers. Unsubscribe anytime.</p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container-xl">
+      <div class="row g-4 footer-top">
+        <div class="col-lg-4">
+          <a href="#home" class="footer-logo">
+            <span class="brand-mark">NX</span>
+            <span class="brand-name">Nexus</span>
+          </a>
+          <p class="footer-tagline">We build digital products that scale with your ambitions.</p>
+          <div class="social-row">
+            <a href="#" aria-label="Twitter/X"><i class="ti ti-brand-x"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="ti ti-brand-linkedin"></i></a>
+            <a href="#" aria-label="GitHub"><i class="ti ti-brand-github"></i></a>
+            <a href="#" aria-label="Dribbble"><i class="ti ti-brand-dribbble"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2 offset-lg-1">
+          <h4 class="footer-col-title">Services</h4>
+          <ul>
+            <li><a href="#services">Strategy</a></li>
+            <li><a href="#services">UX/UI Design</a></li>
+            <li><a href="#services">Engineering</a></li>
+            <li><a href="#services">Growth</a></li>
+            <li><a href="#services">AI Integration</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h4 class="footer-col-title">Company</h4>
+          <ul>
+            <li><a href="#about">About us</a></li>
+            <li><a href="#work">Our work</a></li>
+            <li><a href="#team">Team</a></li>
+            <li><a href="#blog">Insights</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h4 class="footer-col-title">Legal</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+            <li><a href="#">Security</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Nexus Studio Inc. All rights reserved.</p>
+        <p>Crafted with intention in San Francisco.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════════════════════
+       FLOATING BUTTONS
+  ═══════════════════════════════════════════ -->
+  <!-- WhatsApp -->
+  <a href="https://wa.me/14155550100" class="fab-whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+    <i class="ti ti-brand-whatsapp"></i>
+  </a>
+
+  <!-- Back to top -->
+  <button id="backToTop" class="fab-top" aria-label="Back to top" title="Scroll to top">
+    <i class="ti ti-chevron-up"></i>
+  </button>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script src="/js/script.js"></script>
+</body>
+</html>
